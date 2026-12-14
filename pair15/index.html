@@ -1,47 +1,47 @@
 <!DOCTYPE html>
-<html lang="uk">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nova - Реєстрація</title>
+  <title>Nova - Register</title>
   <link rel="stylesheet" href="style.css" type="text/css">
 </head>
 <body>
 <main class="card">
   <p class="brand">COMMUNITY</p>
-  <h1>Створи акаунт</h1>
-  <p class="subtitle">Приєднуйся до нашої спільноти.</p>
+  <h1>Create account</h1>
+  <p class="subtitle">Join our community.</p>
   <form id="register-form" novalidate>
     <div class="field">
-      <label for="username">Ім'я користувача</label>
-      <input id="username" type="text" placeholder="Наприклад, Ivan">
+      <label for="username">Username</label>
+      <input id="username" type="text" placeholder="e.g. Ivan">
       <small id="username-error" class="error"></small>
     </div>
     <div class="field">
-      <label for="email">Електронна пошта</label>
+      <label for="email">Email</label>
       <input id="email" type="email" placeholder="name@example.com">
       <small id="email-error" class="error"></small>
     </div>
     <div class="field">
-      <label for="password">Пароль</label>
+      <label for="password">Password</label>
       <div class="password-row">
-        <input id="password" type="password" placeholder="Мінімум 8 символів">
+        <input id="password" type="password" placeholder="At least 8 characters">
         <button id="toggle-password" class="toggle" type="button">&#128065;&#65039;</button>
       </div>
       <small id="password-error" class="error"></small>
       <div class="strength-track"><div id="strength-bar"></div></div>
-      <small id="strength-text">Надійність пароля</small>
+      <small id="strength-text">Password security</small>
     </div>
     <div class="field">
-      <label for="confirm-password">Повторіть пароль</label>
-      <input id="confirm-password" type="password" placeholder="Введіть пароль повторно">
+      <label for="confirm-password">Confirm password</label>
+      <input id="confirm-password" type="password" placeholder="Confirm your password">
       <small id="confirm-error" class="error"></small>
     </div>
     <div class="field">
-      <label class="terms"><input id="terms" type="checkbox"> Погоджуюся з умовами навчального прикладу</label>
+      <label class="terms"><input id="terms" type="checkbox">I accept the Terms</label>
       <small id="terms-error" class="error"></small>
     </div>
-    <button class="submit" type="submit">Зареєструватися</button>
+    <button class="submit" type="submit">Register</button>
     <p id="result"></p>
   </form>
 </main>
