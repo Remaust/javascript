@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Tournament</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+    <h1>Chess Tournament</h1>
+    <p class="subtitle">Заповніть форму, щоб зареєструватися на турнір.</p>
+    <form id="tournament-form" novalidate>
+        <div class="field">
+            <label for="username">Ім'я учасника</label>
+            <input id="username" type="text" placeholder="Іван">
+            <small id="username-error" class="error"></small>
+        </div>
+        <div class="field">
+            <label for="email">Електронна пошта</label>
+            <input id="email" type="email" placeholder="name@example.com">
+            <small id="email-error" class="error"></small>
+        </div>
+        <div class="field">
+            <label for="rating">Шаховий рейтинг</label>
+            <input id="rating" type="text" placeholder="2400">
+            <small id="rating-error" class="error"></small>
+        </div>
+        <div class="field">
+            <label for="code">Код заявки (наприклад, CT08)</label>
+            <input id="code" type="text" placeholder="CT08">
+            <small id="code-error" class="error"></small>
+        </div>
+        <div class="field">
+            <label class="terms"><input id="terms" type="checkbox">Я погоджуюся з правилами турніру</label>
+            <small id="terms-error" class="error"></small>
+        </div>
+        <button class="submit" type="submit">Зареєструватися на турнір</button>
+        <p id="result"></p>
+    </form>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
